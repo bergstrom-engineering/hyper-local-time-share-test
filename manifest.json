@@ -1,0 +1,32 @@
+{
+  "background_color": "#0a101f",
+  "description": "Noon is when the sun is highest exactly where you are. True sun time, sunrise and sunset for your exact spot.",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "icon.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "icon.png",
+      "type": "image/png"
+    }
+  ],
+  "id": "/hyper-local-time-share-test/",
+  "name": "Hyper-Local Time",
+  "orientation": "portrait",
+  "scope": "/hyper-local-time-share-test/",
+  "short_name": "Sun Time",
+  "start_url": "/hyper-local-time-share-test/",
+  "theme_color": "#0a101f"
+}
